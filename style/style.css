@@ -1,0 +1,1576 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  min-width: 1512px;
+  height: 7012px;
+
+  background: #f8f5f0;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 64px;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #0d1c11;
+}
+
+.logo-icon {
+  height: 32px;
+  width: auto;
+}
+
+.nav-links a {
+  margin-left: 24px;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #0d1c11;
+  font-weight: 500;
+}
+
+.btn.join-btn {
+  background: #ff31c8;
+  padding: 12px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btn.join-btn:hover {
+  opacity: 0.85;
+}
+
+/* Hero Section */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  align-items: center;
+  padding: 140px 160px;
+  gap: 8px;
+  isolation: isolate;
+
+  position: absolute;
+  width: 1512px;
+  height: 808px;
+  left: calc(50% - 1512px / 2);
+  top: 112px;
+
+  background: #f8f5f0;
+}
+
+.hero .pink-left {
+  position: absolute;
+  width: 301.49px;
+  height: 804.04px;
+  left: 5px;
+  top: 0px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.hero .pink-right {
+  position: absolute;
+  width: 276.39px;
+  height: 507.35px;
+  left: 1271px;
+  top: 209px;
+
+  flex: none;
+  order: 6;
+  flex-grow: 0;
+  z-index: 6;
+}
+
+.hero .hand-left {
+  position: absolute;
+  width: 414px;
+  height: 217px;
+  left: -142.5px;
+  top: -8px;
+
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+}
+
+.hero .hand-right {
+  position: absolute;
+  width: 403px;
+  height: 426px;
+  left: 1243.5px;
+  top: 415px;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+}
+
+.hero .icon-insta {
+  position: absolute;
+  width: 26.76px;
+  height: 26.24px;
+  left: 35.49px;
+  top: 336.39px;
+
+  flex: none;
+  order: 10;
+  flex-grow: 0;
+  z-index: 10;
+}
+
+.hero .icon-yt {
+  position: absolute;
+  width: 37.15px;
+  height: 26.7px;
+  left: 1309px;
+  top: 643.87px;
+
+  flex: none;
+  order: 9;
+  flex-grow: 0;
+  z-index: 9;
+}
+
+.hero .icon-fb-left {
+  position: absolute;
+  width: 54.8px;
+  height: 53.14px;
+  left: 132px;
+  top: 699px;
+
+  flex: none;
+  order: 8;
+  flex-grow: 0;
+  z-index: 8;
+}
+
+.hero .icon-fb-right {
+  position: absolute;
+  width: 32.85px;
+  height: 31.86px;
+  left: 1459px;
+  top: 140px;
+
+  flex: none;
+  order: 4;
+  flex-grow: 0;
+  z-index: 4;
+}
+
+.hero .bulb-left {
+  position: absolute;
+  width: 44.12px;
+  height: 69.77px;
+  left: 207px;
+  top: 257px;
+
+  flex: none;
+  order: 7;
+  flex-grow: 0;
+  z-index: 7;
+}
+
+.hero .bulb-right {
+  position: absolute;
+  width: 66.64px;
+  height: 105.39px;
+  left: 1255px;
+  top: 236px;
+
+  flex: none;
+  order: 5;
+  flex-grow: 0;
+  z-index: 5;
+}
+
+.hero .hero-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  gap: 32px;
+  isolation: isolate;
+
+  width: 977px;
+  height: 528px;
+
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+}
+
+.hero .pink-circle {
+  background: url("../assets/pink-circle.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+}
+
+.hero .slogan {
+  width: 977px;
+  height: 336px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 112px;
+  line-height: 112px;
+  text-align: center;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+}
+
+.hero .description {
+  width: 773px;
+  height: 64px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  text-align: center;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 10px 8px 16px;
+  gap: 4px;
+
+  width: 567px;
+  height: 64px;
+
+  background: #ffffff;
+  border-radius: 100px;
+
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+}
+
+.input {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  color: #000;
+  padding-left: 12px;
+}
+
+.input input::placeholder {
+  color: #d4d4d4;
+}
+
+.input-btn {
+  background: #ff60e6;
+  padding: 12px 32px;
+  border-radius: 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Partners Section */
+
+.partners {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  align-items: center;
+  padding: 64px 72px;
+  gap: 64px;
+  isolation: isolate;
+
+  position: absolute;
+  width: 1512px;
+  height: 666px;
+  left: 0px;
+  top: 912px;
+
+  background: #f8f5f0;
+}
+
+.partners .pink-line {
+  position: absolute;
+  width: 668.82px;
+  height: 658.14px;
+  left: 3.35px;
+  top: 2.72px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.partners .partners-wrapper {
+  position: relative;
+}
+
+.partners .partner-text {
+  width: 922px;
+  height: 134px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+  text-align: center;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+}
+
+.partner-text-wrapper {
+  display: inline-block;
+  background: url("../assets/pink-underline.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 30px;
+  padding-bottom: 12px;
+}
+
+.partner-content {
+  width: 1192px;
+  height: 340px;
+
+  background: #ffffff;
+  border-radius: 24px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  padding-left: 8%;
+  gap: 32px;
+
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+  text-align: start;
+}
+
+.partner-content h1 {
+  width: 100%;
+  height: 57px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 57px;
+  text-align: start;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.partner-content p {
+  width: 530px;
+  height: 128px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.partner-cards {
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  overflow-x: auto;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+
+  position: static;
+  width: auto;
+  height: auto;
+  left: auto;
+  top: auto;
+}
+
+.partner-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  gap: 12px;
+
+  width: 404px;
+  height: 196px;
+
+  background: #ff60e6;
+  border-radius: 16px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.logo-time {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 187px;
+
+  width: 356px;
+  height: 40px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.logo-time .logo {
+  margin: 0 auto;
+  width: 40px;
+  height: 40px;
+
+  background: #ffffff;
+  border-radius: 100px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.logo-time .time {
+  margin: 0 auto;
+  width: 149px;
+  height: 30px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.01em;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.partner-card .description {
+  width: 356px;
+  height: 96px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #1f392c;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+/* How we work section one*/
+
+.how-we-work-section-one {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-items: flex-end;
+  padding: 64px 295px;
+  gap: 64px;
+  isolation: isolate;
+
+  position: absolute;
+  width: 1512px;
+  height: 841px;
+  left: 0px;
+  top: 1578px;
+
+  background: #f8f5f0;
+}
+
+.how-we-work-section-one p {
+  width: 922px;
+  height: 134px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+  text-align: center;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.illustration {
+  width: 891px;
+  height: 515px;
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+
+  background: url("../assets/illustration_and_image.png");
+}
+
+.how-we-work-section-one .icon-yt-1 {
+  position: absolute;
+  width: 152.41px;
+  height: 133.45px;
+  left: 933px;
+  top: 301px;
+  transform: rotate(-4.31deg);
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+}
+
+.how-we-work-section-one .icon-yt-2 {
+  position: absolute;
+  width: 30.57px;
+  height: 27.93px;
+  left: 1098px;
+  top: 607px;
+  transform: rotate(20.69deg);
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+}
+
+.how-we-work-section-one .icon-yt-3 {
+  position: absolute;
+  width: 55.47px;
+  height: 39.86px;
+  left: 505px;
+  top: 670px;
+  transform: rotate(-19.02deg);
+  flex: none;
+  order: 4;
+  flex-grow: 0;
+  z-index: 4;
+}
+
+/* How we work section two */
+
+.how-we-work-section-two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 295px;
+  gap: 64px;
+  isolation: isolate;
+  position: absolute;
+  width: 1512px;
+  height: 635px;
+  left: 0px;
+  top: 2419px;
+  background: #f8f5f0;
+  overflow-y: visible;
+  z-index: 1;
+}
+
+.how-we-work-section-two .pink-left {
+  position: absolute;
+  width: 518.66px;
+  height: 701.95px;
+  transform: rotate(2.92deg);
+  left: -14px;
+  top: -20px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.how-we-work-section-two .pink-right {
+  position: absolute;
+  width: 266.67px;
+  height: 464.84px;
+  left: 1255px;
+  top: 88px;
+  flex: none;
+  order: 6;
+  flex-grow: 0;
+  z-index: 6;
+}
+
+.how-we-work-section-two .hand-left {
+  position: absolute;
+  width: 283.01px;
+  height: 412.5px;
+  left: 13px;
+  top: -94.2px;
+  transform: rotate(-27.08deg);
+  flex: none;
+  order: 4;
+  flex-grow: 0;
+  z-index: 4;
+}
+
+.how-we-work-section-two .hand-right {
+  position: absolute;
+  width: 317px;
+  height: 433px;
+  left: 1196px;
+  top: 292px;
+  flex: none;
+  order: 5;
+  flex-grow: 0;
+  z-index: 5;
+}
+
+.like-left {
+  position: absolute;
+  width: 158.48px;
+  height: 141.94px;
+  left: 243px;
+  top: 280px;
+  transform: rotate(-0.34deg);
+  flex: none;
+  order: 7;
+  flex-grow: 0;
+  z-index: 7;
+}
+
+.like-right {
+  position: absolute;
+  width: 149.48px;
+  height: 129.94px;
+  left: 1125px;
+  top: 173px;
+  transform: rotate(-0.34deg);
+  flex: none;
+  order: 8;
+  flex-grow: 0;
+  z-index: 8;
+}
+
+.how-we-work-section-two h1 {
+  width: 922px;
+  height: 201px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+  text-align: center;
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.how-we-work-section-two h2 {
+  width: 922px;
+  height: 114px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 38px;
+  text-align: center;
+  color: #1f392c;
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+.how-we-work-section-two p {
+  width: 691px;
+  height: 64px;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  text-align: center;
+  color: #1f392c;
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+}
+
+/* How we work section three */
+
+.how-we-work-section-three {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 245px;
+  gap: 64px;
+  position: absolute;
+  width: 1512px;
+  height: 1801px;
+  left: 0px;
+  top: 3058px;
+  background: #f8f5f0;
+}
+
+.how-we-work-section-three .step-one {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+  width: 973px;
+  height: 515px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-one .title-description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+  width: 423px;
+  height: 352px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-one .title-description h1 {
+  width: 423px;
+  height: 48px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  color: #1f392c;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-one .title-description p {
+  width: 396px;
+  height: 288px;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-two {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+  width: 1022px;
+  height: 515px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-two .title-description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+  width: 472px;
+  height: 224px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-two .title-description h1 {
+  width: 472px;
+  height: 48px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  color: #1f392c;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-one .title-description p {
+  width: 396px;
+  height: 160px;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-three {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+  width: 1011px;
+  height: 515px;
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-three .title-description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+  width: 461px;
+  height: 224px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-three .title-description h1 {
+  width: 461px;
+  height: 48px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  color: #1f392c;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.how-we-work-section-three .step-three .title-description p {
+  width: 396px;
+  height: 160px;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+/* Review Section */
+
+.review-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-items: flex-start;
+  padding: 64px 160px;
+  gap: 64px;
+  isolation: isolate;
+
+  position: absolute;
+  width: 1512px;
+  height: 1043px;
+  left: 0px;
+  top: 4859px;
+
+  background: #f8f5f0;
+}
+
+.review-section .description {
+  width: 1192px;
+  height: 32px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  text-align: center;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.review-section .title-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+
+  width: 938px;
+  height: 134px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+}
+
+.review-section .title-wrapper .frame-one {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+
+  width: 938px;
+  height: 67px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-one {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+
+  width: 938px;
+  height: 67px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-one .text-one {
+  width: 336px;
+  height: 67px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-one .text-two {
+  width: 506px;
+  height: 67px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+
+  color: #1f392c;
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-two {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+
+  width: 938px;
+  height: 67px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-two .text-one {
+  width: 170px;
+  height: 67px;
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+  color: #1f392c;
+  flex: none;
+  flex-grow: 0;
+}
+
+.review-section .title-wrapper .frame-two .text-two {
+  width: 539px;
+  height: 67px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+
+  color: #1f392c;
+  flex: none;
+  flex-grow: 0;
+  background: url("../assets/review-pink-circle.png");
+  background-size: cover;
+}
+
+.review-section .title-wrapper .text {
+  width: 922px;
+  height: 67px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+  margin-top: 6%;
+
+  color: #1f392c;
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+  background: url("../assets/review-underline.png");
+  background-repeat: no-repeat;
+  background-position: 20% 100%;
+}
+
+.review-section .subtitle-icon-btns {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 13%;
+  gap: 760px;
+
+  width: 1272px;
+  height: 76px;
+  flex: none;
+  order: 3;
+  flex-grow: 0;
+  z-index: 3;
+}
+
+.review-section .subtitle-icon-btns .subtitle {
+  margin: 0 auto;
+  width: 416px;
+  height: 76px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 38px;
+
+  color: #1f392c;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .cards {
+  display: flex;
+  flex-direction: column;
+  overflow-x: auto;
+  overflow-y: hidden;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 8px;
+
+  position: absolute;
+  width: 1588px;
+  height: 352px;
+  left: 160px;
+  top: 627px;
+  flex: none;
+  order: 4;
+  flex-grow: 0;
+  z-index: 4;
+
+  scroll-behavior: smooth;
+}
+
+.review-section .cards .cards-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+
+  height: 100%;
+  min-width: max-content;
+  overflow: visible;
+}
+
+.review-section .cards .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 56px;
+  gap: 16px;
+
+  width: 508px;
+  height: 352px;
+
+  background: #ffadf2;
+  border-radius: 16px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.review-section .cards .card h2 {
+  width: 396px;
+  height: 40px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.01em;
+
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+.review-section .cards .card p {
+  width: 396px;
+  height: 150px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+
+  color: #1f392c;
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Reliability Section */
+
+.reliability-section {
+  position: absolute;
+  width: 1512px;
+  height: 643px;
+  left: 0px;
+  top: 5902px;
+}
+
+.reliability-section .cards {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+
+  position: absolute;
+  width: 1192px;
+  height: 515px;
+  left: calc(50% - 1192px / 2);
+  top: 64px;
+}
+
+.reliability-section .cards .logo-description {
+  width: 580px;
+  height: 515px;
+  position: relative;
+  overflow: hidden;
+
+  background: #ff60e6;
+  border-radius: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.reliability-section .cards .logo-description .logos-1 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+
+  position: absolute;
+  width: 664px;
+  height: 120px;
+  left: -28px;
+  top: 56px;
+}
+
+.reliability-section .cards .logo-description .logos-2 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+
+  position: absolute;
+  width: 664px;
+  height: 120px;
+  left: -60px;
+  top: 192px;
+}
+
+.reliability-section .cards .logo-description p {
+  position: absolute;
+  width: 412px;
+  height: 160px;
+  left: 56px;
+  top: 331px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+
+  color: #1f392c;
+}
+
+.reliability-section .cards .info {
+  width: 580px;
+  height: 515px;
+  position: relative;
+  background: #ffffff;
+  border-radius: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.reliability-section .cards .info h1 {
+  position: absolute;
+  width: 188px;
+  height: 67px;
+  left: 56px;
+  top: 56px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+
+  color: #1f392c;
+}
+
+.reliability-section .cards .info p {
+  position: absolute;
+  width: 398px;
+  height: 160px;
+  left: 56px;
+  top: 139px;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1f392c;
+}
+
+/* Footer Section */
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 160px;
+  gap: 64px;
+
+  position: absolute;
+  width: 1512px;
+  height: 467px;
+  left: 0px;
+  top: 6545px;
+}
+
+.footer-section .title-description {
+  width: 1192px;
+  height: 107px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.footer-section .title-description h1 {
+  position: absolute;
+  width: 902px;
+  height: 67px;
+  left: calc(50% - 902px / 2);
+  top: 64px;
+
+  font-family: "SF Pro Display";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 67px;
+
+  color: #1f392c;
+}
+
+.footer-section .title-description p {
+  position: absolute;
+  width: 1192px;
+  height: 32px;
+  left: 160px;
+  top: 139px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  text-align: center;
+
+  color: #1f392c;
+}
+
+.footer-section .footer-input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 0px 8px 16px;
+  gap: 4px;
+
+  width: 567px;
+  height: 64px;
+
+  background: #ffffff;
+  border-radius: 100px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.footer-section .copy-menu-social {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 343px;
+  isolation: isolate;
+  position: relative;
+
+  width: 1192px;
+  height: 40px;
+
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+}
+
+.footer-section .copy-menu-social .copy {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  margin: 0 auto;
+  width: 149px;
+  height: 40px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  z-index: 0;
+}
+
+.footer-section .copy-menu-social .copy .symbol {
+  width: 28px;
+  height: 40px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  text-align: center;
+  color: #1f392c;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.footer-section .copy-menu-social .copy .text {
+  width: 113px;
+  height: 32px;
+
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1f392c;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.footer-section .copy-menu-social .menu {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+
+  position: absolute;
+  width: 450px;
+  height: 24px;
+  left: calc(50% - 450px / 2);
+  top: 8px;
+
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+  z-index: 2;
+}
+
+.footer-section .copy-menu-social .menu a {
+  width: auto;
+  height: 24px;
+
+  text-decoration: none;
+  font-family: "SF Pro Text";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  color: #1f392c;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.footer-section .copy-menu-social .social {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+
+  margin: 0 auto;
+  width: 128px;
+  height: 32px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+}
